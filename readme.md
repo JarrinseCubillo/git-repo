@@ -41,7 +41,7 @@ git push origin main
 
 ## ✒️ Autor
 
-* **Jarrinse Cubillo** - *Estudiante de Git* - [Tu perfil de GitHub](https://github.com/JarrinseCubillo/)
+* **Jarrinse Cubillo** - *Estudiante de Git* - [GitHub](https://github.com/JarrinseCubillo/)
 
 ---
 ⌨️ *Este archivo es parte de mis ejercicios prácticos de control de versiones.*
